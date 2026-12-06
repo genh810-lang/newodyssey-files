@@ -127,6 +127,16 @@
             "url": "https://raw.githubusercontent.com/genh810-lang/newodyssey-files/main/servers/newodyssey-26.2/fabricmods/required/newodyssey-client-1.0.0.jar",
             "MD5": "fff209017f710eeaeaa99be5268d371a"
           }
+        },
+        {
+          "id": "com.newodyssey.content:newodyssey_content:1.0.0@jar",
+          "name": "New Odyssey Content",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 18040,
+            "url": "https://raw.githubusercontent.com/genh810-lang/newodyssey-files/main/servers/newodyssey-26.2/fabricmods/required/newodyssey-content-1.0.0.jar",
+            "MD5": "a1a77fbb103b1f661ec7c42ec7cf2e09"
+          }
         }
       ]
     }
