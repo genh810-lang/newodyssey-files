@@ -123,9 +123,9 @@
           "name": "New Odyssey Client",
           "type": "FabricMod",
           "artifact": {
-            "size": 3173030,
+            "size": 3177111,
             "url": "https://raw.githubusercontent.com/genh810-lang/newodyssey-files/main/servers/newodyssey-26.2/fabricmods/required/newodyssey-client-1.0.0.jar",
-            "MD5": "1e16bcd04f4cd43f58e1e0111fba7afd"
+            "MD5": "024b367a34a57b8fe358f6ca2ade01a1"
           }
         },
         {
